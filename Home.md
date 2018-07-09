@@ -2,17 +2,17 @@ Sharecuts is a resource for finding fun and helpful automation shortcuts for App
 
 Shortcuts is currently in development. If you would like to try it on your own iOS device request an invitation through [Apple Developer Downloads](https://developer.apple.com/download/). **Note:** You must be a registered Apple Developer to be invited.
 
-## How to Contribute (Development)
+### How to Contribute (Development)
 
 Sharecuts is written in Swift and it uses the [Vapor](https://vapor.codes) framework.
 
-## Production stack
+### Production stack
 
 The app is hosted on a Mac Mini in [MacStadium](https://macstadium.com), running macOS High Sierra. It uses PostgreSQL as its database and [Backblaze B2](https://www.backblaze.com/b2/cloud-storage.html) to store the shortcuts files.
 
 In production, the app listens on a local port and is started by a launch daemon, to expose the app to the internet, Nginx is used as a proxy. All access to the website and API goes through [CloudFlare](https://cloudflare.com) which is used as a DNS provider, cache, CDN and to protect the app from abuse.
 
-## Setting up the environment
+### Setting up the environment
 
 Building and running Sharecuts locally requires the following environment:
 
@@ -22,7 +22,7 @@ Building and running Sharecuts locally requires the following environment:
 - [B2 command line tool](https://www.backblaze.com/b2/docs/quick_command_line.html)
 - PostgreSQL (I recommend using [Postgres.app](http://postgresapp.com))
 
-## Environment variables
+### Environment variables
 
 A `.env` file should be placed in the app's working directory to configure some aspects of the app, here's a brief explanation of the environment variables:
 
