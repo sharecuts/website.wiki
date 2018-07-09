@@ -1,4 +1,4 @@
-Sharecuts is a resource for finding fun and helpful automation shortcuts for Apple's latest Shortcuts automation app. 
+### Sharecuts is a resource for finding fun and helpful automation shortcuts for Apple's latest Shortcuts automation app. 
 
 Shortcuts is currently in development. If you would like to try it on your own iOS device request an invitation through [Apple Developer Downloads](https://developer.apple.com/download/). 
 
