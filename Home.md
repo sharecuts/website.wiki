@@ -4,7 +4,7 @@ Shortcuts is currently in development. If you would like to try it on your own i
 
 **Note:** You must be a registered Apple Developer to be invited and use the Shortcuts app.
 
-### How to Contribute (Development)
+# How to Contribute (Development)
 
 Sharecuts is written in Swift and it uses the [Vapor](https://vapor.codes) framework.
 
