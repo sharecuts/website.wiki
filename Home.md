@@ -1,6 +1,6 @@
 ### Sharecuts is a resource for finding fun and helpful automation shortcuts for Apple's latest Shortcuts automation app. 
 
-Shortcuts is currently in development. If you would like to try it on your own iOS device request an invitation through [Apple Developer Downloads](https://developer.apple.com/download/). 
+Shortcuts is currently in development by Apple. If you would like to install it on your own iOS device request an invitation through [Apple Developer Downloads](https://developer.apple.com/download/). 
 
 **Note:** You must be a registered Apple Developer to be invited and use the Shortcuts app.
 
