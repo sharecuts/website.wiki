@@ -1,16 +1,16 @@
 ### Sharecuts is a resource for finding fun and helpful automation shortcuts for Apple's latest Shortcuts automation app. 
 
-Shortcuts is currently in development by Apple. If you would like to install it on your own iOS device request an invitation through [Apple Developer Downloads](https://developer.apple.com/download/). 
+Shortcuts is currently in development by Apple. If you would like to install it on your own iOS device request an invitation through [Apple Developer Downloads](https://developer.apple.com/download/){:target="_blank"}. 
 
 **Note:** You must be a registered Apple Developer to be invited and use the Shortcuts app.
 
 # How to Contribute (Development)
 
-Sharecuts is written in Swift and it uses the [Vapor](https://vapor.codes) framework.
+Sharecuts is written in Swift and it uses the [Vapor](https://vapor.codes){:target="_blank"} framework.
 
 ### Production Stack
 
-The app is hosted on a Mac Mini in [MacStadium](https://macstadium.com), running macOS High Sierra. It uses PostgreSQL as its database and [Backblaze B2](https://www.backblaze.com/b2/cloud-storage.html) to store the shortcuts files.
+The app is hosted on a Mac Mini in [MacStadium](https://macstadium.com){:target="_blank"}, running macOS High Sierra. It uses PostgreSQL as its database and [Backblaze B2](https://www.backblaze.com/b2/cloud-storage.html){:target="_blank"} to store the shortcuts files.
 
 In production, the app listens on a local port and is started by a launch daemon, to expose the app to the internet, Nginx is used as a proxy. All access to the website and API goes through [CloudFlare](https://cloudflare.com) which is used as a DNS provider, cache, CDN and to protect the app from abuse.
 
@@ -20,9 +20,9 @@ Building and running Sharecuts locally requires the following environment:
 
 - macOS High Sierra
 - Xcode 9 or 10
-- Swift 4.1.2 (I recommend using [SwiftEnv](https://github.com/kylef/swiftenv))
-- [B2 command line tool](https://www.backblaze.com/b2/docs/quick_command_line.html)
-- PostgreSQL (I recommend using [Postgres.app](http://postgresapp.com))
+- Swift 4.1.2 (I recommend using [SwiftEnv](https://github.com/kylef/swiftenv){:target="_blank"})
+- [B2 command line tool](https://www.backblaze.com/b2/docs/quick_command_line.html){:target="_blank"}
+- PostgreSQL (I recommend using [Postgres.app](http://postgresapp.com){:target="_blank"})
 
 ### Environment Variables
 
