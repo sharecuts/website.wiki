@@ -30,7 +30,7 @@ Sharecuts started on and supports <a href="https://swift.org/download/#snapshots
 **Note:** <a href="https://github.com/kylef/swiftenv" target="_blank">SwiftEnv</a> is great for when you work on projects that require different versions of Swift.
 
 ## Database
-Sharecuts utilizies <a href="https://www.postgresql.org/" target="_blank" title="PostgreSQL">PostgreSQL</a>, a highly advanced open source relational database.
+Sharecuts utilizies <a href="https://www.postgresql.org/" target="_blank" title="PostgreSQL">PostgreSQL</a>, a highly advanced open source relational database. A base database file is not provided so no items (sharecuts) will appear on your local server.
 
 **macOS**  
 Setup a PostgreSQL server with <a href="http://postgresapp.com" target="_blank" title="Postgres.app Server Application for macOS">Postgres.app For Mac</a>. <a href="https://eggerapps.at/postico/" target="_blank" title="Postico - PostgreSQL Management Application for macOS">Postico</a> is a great GUI app for managing your database.
